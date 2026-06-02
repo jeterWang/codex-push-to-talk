@@ -1,0 +1,14 @@
+[project]
+name = "codex-ptt"
+version = "0.1.0"
+description = "Push-to-talk transcription sender for Codex desktop on Windows."
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28.1",
+    "numpy>=2.2.6",
+    "python-dotenv>=1.1.0",
+    "sounddevice>=0.5.2",
+]
+
+[tool.uv]
+package = false

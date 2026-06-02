@@ -1,0 +1,8 @@
+.env
+.venv/
+runtime/
+__pycache__/
+*.pyc
+
+# Local AHK/test scratch files
+work/
